@@ -28,7 +28,7 @@
     "react-native-worklets": "0.13.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "tailwindcss": "3.4.19",
     "typescript": "^7.0.2"
